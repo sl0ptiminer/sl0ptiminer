@@ -1,6 +1,6 @@
 # Sl0ptiminer licence
 
-Licence version 2. It applies to Sl0ptiminer 1.0.0 and to later releases supplied with this same text.
+Licence version 1. It applies to Sl0ptiminer 0.8.3 and to later releases supplied with this same text.
 
 Sl0ptiminer is made and operated by **Evern00b**, an independent developer established in Finland. Contact for
 licence matters, security, privacy and consumer claims: `security@sl0ptiminer.com`.
@@ -10,9 +10,8 @@ licence matters, security, privacy and consumer claims: `security@sl0ptiminer.co
 - You may mine privately or commercially on machines you own or are authorised to operate.
 - A compulsory developer fee uses a percentage of active mining time, at the rate set for the algorithm you mine
   (section 5). You pay nothing separately.
-- The miner connects to your pools, checks for updates at the official site and GitHub, and, if you turn on Home
-  Assistant, connects to the MQTT broker you name. Sending a benchmark result or a fault report to us is a separate
-  choice (section 6).
+- The miner connects to your pools and checks for updates at the official site and GitHub. Sending a benchmark result or
+  a fault report to us is a separate choice (section 6).
 - Your mining can pause after 24 hours of healthy mining without a completed fee window. A fee-setting mismatch stops
   mining (section 5). The minimum-version rule can stop mining for you and for the developer after seven days, and so
   can 30 days without a verified update file (section 8).
@@ -83,27 +82,16 @@ programs work together, or to resell it where the law permits.
    results locally.
 4. A fault may create a local record. The miner sends us a fault report only if you request it by command or submit
    it from its report page. Your mining operating system may forward logs or status messages to its own service.
-5. Home Assistant is optional. If you turn it on, the miner keeps a connection to the MQTT broker you name. It is
-   encrypted unless your broker offers no encryption or you choose to connect without it in its setup; then others on
-   your network can read it, and Home Assistant can only watch and pause the miner unless you allow more in its setup.
-   The broker sees your IP address and the login you set, and receives a random rig identifier and session codes, the
-   rig name (the worker name of your pool login unless you set another) and the topics you chose, a description of its
-   devices and controls for Home Assistant, the miner's version and state, its pause, profile and thread-limit settings
-   and command results, update notices, share counts, run time, and the hashrate, power and temperature readings
-   available for its devices. The miner takes pause, profile and thread-limit commands from the broker; over an
-   unencrypted connection to another machine, only pause unless you allowed the others. It sends none of this to us.
 
 Benchmark results and fault reports go to `bench.sl0ptiminer.com`. The privacy notice on the official site
 (`/privacy/`) says what is sent, who receives it, your choices and how long it is kept.
 
 ## 7. What the program does on your machine
 
-- The miner stores your settings, tuning, minimum-version state, benchmark choices and latest results, and recent faults
-  in your user configuration folder, and with Home Assistant on, its random rig identifier, the broker login you enter
-  in its setup (in a private file), a copy of the broker's CA certificate if you give one, and a local list of
-  graphics-card identifiers. It also keeps small status and lock files there and caches compiled graphics programs. With
-  `--state-file` it writes mining statistics to the file you name; the screen and `--line` modes can also write a log
-  file (`--log-file`). A log may contain a readable share link (section 6, point 3).
+- The miner stores your settings, tuning, minimum-version state, benchmark choices and latest results, and recent
+  faults in your user configuration folder. It also caches compiled graphics programs. With `--state-file` it writes
+  mining statistics to the file you name; the screen and `--line` modes can also write a log file (`--log-file`). A
+  log may contain a readable share link (section 6, point 3).
 - Before it starts mining, it verifies the program file and the files named in the signed release list, and does not
   mine if they do not match.
 - None of our packages installs the program as a service or makes it start by itself. The Linux install command and
