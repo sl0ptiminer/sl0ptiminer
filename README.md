@@ -1,17 +1,17 @@
 <p align="center"><img src="banner.png" width="1280" alt="Sl0ptiminer. Optimized for your mining pleasure."></p>
 
-**Current version 1.1.2**, released 2026-12-25. [What changed](https://sl0ptiminer.com/releases/#v1-1-2)
+**Current version 1.2.0**, released 2026-12-29. [What changed](https://sl0ptiminer.com/releases/#v1-2-0)
 
-Sl0ptiminer is a cryptocurrency miner. It mines Hoohash for Hoosat (HTN), on x86-64 processors, 64-bit ARM processors and NVIDIA graphics cards. Systems: Linux, macOS and HiveOS. This repository holds its signed release packages, the same files as on the official site, https://sl0ptiminer.com. Use it if the site cannot be reached. Sl0ptiminer is closed source and paid for by a [developer fee](https://sl0ptiminer.com/wiki/fee/).
+Sl0ptiminer is a cryptocurrency miner. It mines Hoohash for Hoosat (HTN) and Mercatura for Mercatura (MCA), on x86-64 processors, 64-bit ARM processors and NVIDIA graphics cards. Systems: Linux, macOS and HiveOS. This repository holds its signed release packages, the same files as on the official site, https://sl0ptiminer.com. Use it if the site cannot be reached. Sl0ptiminer is closed source and paid for by a [developer fee](https://sl0ptiminer.com/wiki/fee/).
 
 ## Packages
 
 | System | Needs | Package | Guide |
 |---|---|---|---|
-| Linux | x86-64 · glibc 2.31 or newer · mines on NVIDIA cards, and on the processor with AVX2, FMA and BMI2 | [`sloptiminer-1.1.2-linux-x86_64-gnu.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.1.2/sloptiminer-1.1.2-linux-x86_64-gnu.tar.gz) · 9.2 MB | [Linux guide](https://sl0ptiminer.com/guides/linux/) |
-| Linux on ARM | 64-bit ARM · glibc 2.31 or newer · also mines on NVIDIA cards | [`sloptiminer-1.1.2-linux-aarch64-gnu.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.1.2/sloptiminer-1.1.2-linux-aarch64-gnu.tar.gz) · 8.8 MB | [Linux guide](https://sl0ptiminer.com/guides/linux/) |
-| macOS | Macs with Apple silicon · CPU only | [`sloptiminer-1.1.2-macos-aarch64.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.1.2/sloptiminer-1.1.2-macos-aarch64.tar.gz) · 5.2 MB | [macOS guide](https://sl0ptiminer.com/guides/mac/) |
-| HiveOS | custom miner package | [`sl0ptiminer-1.1.2.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.1.2/sl0ptiminer-1.1.2.tar.gz) · 9.2 MB | [HiveOS guide](https://sl0ptiminer.com/guides/hiveos/) |
+| Linux | x86-64 · glibc 2.31 or newer · mines on NVIDIA cards, and on the processor with AVX2, FMA and BMI2 | [`sloptiminer-1.2.0-linux-x86_64-gnu.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.2.0/sloptiminer-1.2.0-linux-x86_64-gnu.tar.gz) · 11.4 MB | [Linux guide](https://sl0ptiminer.com/guides/linux/) |
+| Linux on ARM | 64-bit ARM · glibc 2.31 or newer · also mines on NVIDIA cards | [`sloptiminer-1.2.0-linux-aarch64-gnu.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.2.0/sloptiminer-1.2.0-linux-aarch64-gnu.tar.gz) · 11.0 MB | [Linux guide](https://sl0ptiminer.com/guides/linux/) |
+| macOS | Macs with Apple silicon · CPU only | [`sloptiminer-1.2.0-macos-aarch64.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.2.0/sloptiminer-1.2.0-macos-aarch64.tar.gz) · 5.3 MB | [macOS guide](https://sl0ptiminer.com/guides/mac/) |
+| HiveOS | custom miner package | [`sl0ptiminer-1.2.0.tar.gz`](https://github.com/sl0ptiminer/sl0ptiminer/releases/download/v1.2.0/sl0ptiminer-1.2.0.tar.gz) · 11.4 MB | [HiveOS guide](https://sl0ptiminer.com/guides/hiveos/) |
 
 Not available: [mmpOS](https://sl0ptiminer.com/guides/mmpos/), [RaveOS](https://sl0ptiminer.com/guides/raveos/), [Windows](https://sl0ptiminer.com/guides/windows/) and [SimpleMining OS](https://sl0ptiminer.com/guides/simplemining/).
 
